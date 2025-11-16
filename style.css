@@ -1,0 +1,28 @@
+:root {
+  --emsoft: #343351;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #f7f8fb 0%, #ffffff 100%);
+  color: #222;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+#buscar-btn:hover,
+#enviar-btn:hover {
+  opacity: 0.95;
+}
+
+input[readonly] {
+  background-color: #f5f6fb;
+}
+
+/* Responsividade leve */
+@media (max-width: 576px) {
+  .card-body { padding: 1rem; }
+  #cep { font-size: 1rem; }
+}
